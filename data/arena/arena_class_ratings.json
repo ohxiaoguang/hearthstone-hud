@@ -1,118 +1,118 @@
 {
   "schema": 1,
   "source": "Firestone / Zero-to-Heroes static public class statistics",
-  "captured_at": "2026-12-05T15:49:46.508032+00:00",
+  "captured_at": "2026-12-06T15:51:48.169205+00:00",
   "aggregation": "sum totalGames and totalsWins by playerClass; rank by exact wins/games ratio",
   "modes": {
     "arena": {
       "url": "https://static.zerotoheroes.com/api/arena/stats/classes/arena/last-patch/overview.gz.json",
-      "source_sha256": "2728950ef7c61873b2028d9cba367f43409b2de82c6db572d0ef266029505456",
-      "json_sha256": "2728950ef7c61873b2028d9cba367f43409b2de82c6db572d0ef266029505456",
-      "source_bytes": 29267,
-      "source_lastUpdated": "2026-12-05T07:25:41.944Z",
+      "source_sha256": "c2166fbce504d2fefa9db1a82f826d42666ff5821be4a41d674a7236b8e8fc57",
+      "json_sha256": "c2166fbce504d2fefa9db1a82f826d42666ff5821be4a41d674a7236b8e8fc57",
+      "source_bytes": 29273,
+      "source_lastUpdated": "2026-12-06T07:25:42.318Z",
       "source_timePeriod": "last-patch",
       "source_rows": 51,
       "validated": true,
       "classes": {
-        "SHAMAN": {
-          "totalGames": 78059,
-          "totalsWins": 48145
-        },
-        "WARLOCK": {
-          "totalGames": 39814,
-          "totalsWins": 23210
-        },
-        "DEATHKNIGHT": {
-          "totalGames": 116912,
-          "totalsWins": 72834
-        },
         "PALADIN": {
-          "totalGames": 52440,
-          "totalsWins": 32484
-        },
-        "HUNTER": {
-          "totalGames": 49952,
-          "totalsWins": 31241
-        },
-        "PRIEST": {
-          "totalGames": 41559,
-          "totalsWins": 23296
-        },
-        "WARRIOR": {
-          "totalGames": 54440,
-          "totalsWins": 30803
-        },
-        "MAGE": {
-          "totalGames": 38025,
-          "totalsWins": 20794
-        },
-        "DRUID": {
-          "totalGames": 15116,
-          "totalsWins": 7874
+          "totalGames": 54077,
+          "totalsWins": 33502
         },
         "DEMONHUNTER": {
-          "totalGames": 7208,
-          "totalsWins": 3642
+          "totalGames": 7400,
+          "totalsWins": 3739
+        },
+        "SHAMAN": {
+          "totalGames": 80529,
+          "totalsWins": 49691
+        },
+        "WARLOCK": {
+          "totalGames": 40752,
+          "totalsWins": 23755
+        },
+        "HUNTER": {
+          "totalGames": 51797,
+          "totalsWins": 32380
+        },
+        "MAGE": {
+          "totalGames": 39402,
+          "totalsWins": 21551
+        },
+        "PRIEST": {
+          "totalGames": 43283,
+          "totalsWins": 24345
+        },
+        "WARRIOR": {
+          "totalGames": 56649,
+          "totalsWins": 32073
         },
         "ROGUE": {
-          "totalGames": 23378,
-          "totalsWins": 12637
+          "totalGames": 24145,
+          "totalsWins": 13089
+        },
+        "DEATHKNIGHT": {
+          "totalGames": 121075,
+          "totalsWins": 75422
+        },
+        "DRUID": {
+          "totalGames": 15642,
+          "totalsWins": 8149
         }
       }
     },
     "arena-underground": {
       "url": "https://static.zerotoheroes.com/api/arena/stats/classes/arena-underground/last-patch/overview.gz.json",
-      "source_sha256": "9d6801c8553682a111187e6fc7a5fb5689415f9ae33c8092cf4fd622adc8af9b",
-      "json_sha256": "9d6801c8553682a111187e6fc7a5fb5689415f9ae33c8092cf4fd622adc8af9b",
-      "source_bytes": 77822,
-      "source_lastUpdated": "2026-12-05T07:25:42.467Z",
+      "source_sha256": "560d7b98f47bcdff15093311772590c3fe8b71f861b91043036b1ac3f9257b02",
+      "json_sha256": "560d7b98f47bcdff15093311772590c3fe8b71f861b91043036b1ac3f9257b02",
+      "source_bytes": 78662,
+      "source_lastUpdated": "2026-12-06T07:25:42.417Z",
       "source_timePeriod": "last-patch",
       "source_rows": 109,
       "validated": true,
       "classes": {
-        "MAGE": {
-          "totalGames": 466996,
-          "totalsWins": 243784
-        },
         "SHAMAN": {
-          "totalGames": 1031388,
-          "totalsWins": 583430
-        },
-        "DEATHKNIGHT": {
-          "totalGames": 1564086,
-          "totalsWins": 913669
-        },
-        "HUNTER": {
-          "totalGames": 659169,
-          "totalsWins": 375885
-        },
-        "PALADIN": {
-          "totalGames": 559912,
-          "totalsWins": 314807
+          "totalGames": 1064848,
+          "totalsWins": 602197
         },
         "WARRIOR": {
-          "totalGames": 846054,
-          "totalsWins": 464117
+          "totalGames": 878175,
+          "totalsWins": 481694
+        },
+        "PALADIN": {
+          "totalGames": 578527,
+          "totalsWins": 325199
+        },
+        "MAGE": {
+          "totalGames": 483890,
+          "totalsWins": 252535
+        },
+        "DEATHKNIGHT": {
+          "totalGames": 1620947,
+          "totalsWins": 946855
         },
         "PRIEST": {
-          "totalGames": 457084,
-          "totalsWins": 249294
+          "totalGames": 476952,
+          "totalsWins": 260148
+        },
+        "HUNTER": {
+          "totalGames": 683380,
+          "totalsWins": 389723
         },
         "WARLOCK": {
-          "totalGames": 334004,
-          "totalsWins": 183740
-        },
-        "ROGUE": {
-          "totalGames": 208540,
-          "totalsWins": 106155
-        },
-        "DEMONHUNTER": {
-          "totalGames": 31023,
-          "totalsWins": 15286
+          "totalGames": 341254,
+          "totalsWins": 187734
         },
         "DRUID": {
-          "totalGames": 98330,
-          "totalsWins": 47706
+          "totalGames": 102232,
+          "totalsWins": 49580
+        },
+        "ROGUE": {
+          "totalGames": 215313,
+          "totalsWins": 109532
+        },
+        "DEMONHUNTER": {
+          "totalGames": 31889,
+          "totalsWins": 15705
         }
       }
     }

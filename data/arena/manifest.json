@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-05T15:49:46.508032+00:00",
+  "updated_at": "2026-12-06T15:51:48.169205+00:00",
   "files": {
     "arena_ratings.json": {
       "url": "https://raw.githubusercontent.com/ohxiaoguang/hearthstone-hud/main/data/arena/arena_ratings.json",
@@ -12,17 +12,17 @@
     },
     "arena_class_ratings.json": {
       "url": "https://raw.githubusercontent.com/ohxiaoguang/hearthstone-hud/main/data/arena/arena_class_ratings.json",
-      "sha256": "62e749e5e85fd445b4126ae3bc8f0f6a2e8052f638a543b487406b9a8ca6707f",
+      "sha256": "19bf366038c0e7817978f65725632e102d082afe6385832f6ac6bb941aedf836",
       "source": "Firestone / Zero-to-Heroes static public class statistics",
-      "captured_at": "2026-12-05T15:49:46.508032+00:00",
+      "captured_at": "2026-12-06T15:51:48.169205+00:00",
       "modes": {
         "arena": {
           "source_url": "https://static.zerotoheroes.com/api/arena/stats/classes/arena/last-patch/overview.gz.json",
-          "upstream_updated_at": "2026-12-05T07:25:41.944Z"
+          "upstream_updated_at": "2026-12-06T07:25:42.318Z"
         },
         "arena-underground": {
           "source_url": "https://static.zerotoheroes.com/api/arena/stats/classes/arena-underground/last-patch/overview.gz.json",
-          "upstream_updated_at": "2026-12-05T07:25:42.467Z"
+          "upstream_updated_at": "2026-12-06T07:25:42.417Z"
         }
       }
     }
